@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Роман Марданян — Видео-портфолио (Reels / Shorts / AI-контент)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F8FA;
+      --surface: #FFFFFF;
+      --border: #DCE3EC;
+      --ink: #0F172A;
+      --muted: #526071;
+      --accent: #0B5D4B;
+      --accent-soft: #E5F4EF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(22px, 3vw, 30px);
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 62ch;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card:target {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .video-box {
+      background: #0B1117;
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 9 / 16;
+      max-height: 540px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: -0.015em;
+    }
+    .role {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+    .desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .direct {
+      font-size: 13px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .direct:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Роман Марданян — Примеры видео и контент-системы</h1>
+        <p class="sub">
+          Вертикальные ролики (Reels / Shorts / TikTok): идея, сценарий, съёмка, озвучка, темп-монтаж, субтитры и программная графика (Remotion / AI-пайплайн).
+        </p>
+      </div>
+      <div class="links">
+        <a class="chip" href="https://www.instagram.com/romardanyan/" target="_blank" rel="noopener">Instagram @romardanyan</a>
+        <a class="chip" href="https://www.instagram.com/hope.wear.ru/" target="_blank" rel="noopener">Бренд @hope.wear.ru</a>
+        <a class="chip" href="https://t.me/MardanyanRo" target="_blank" rel="noopener">Telegram @MardanyanRo</a>
+        <a class="chip" href="https://setlyfit.ru" target="_blank" rel="noopener">Проект Setly</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <article class="card" id="video-1">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/K1_kommenty.mp4"></video>
+        </div>
+        <span class="role">Полный цикл: идея, сценарий, съёмка, Remotion-графика, монтаж, звук, субтитры</span>
+        <h2>1. Серия «Сколько это сильно» — разбор комментариев</h2>
+        <p class="desc">Виральный серийный формат с удержанием на первых 2 секундах, быстрыми склейками, визуализацией цифр и чистыми субтитрами в safe-zone.</p>
+        <a class="direct" href="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/K1_kommenty.mp4" target="_blank" rel="noopener">Открыть исходный MP4</a>
+      </article>
+
+      <article class="card" id="video-2">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/K2_zhim_ves.mp4"></video>
+        </div>
+        <span class="role">Полный цикл: идея, сценарий, съёмка, графика, монтаж, озвучка, субтитры</span>
+        <h2>2. Серия «Сколько это сильно» — разбор нормативов по весу</h2>
+        <p class="desc">Экспертный формат с наглядным сравнением показателей (70 / 90 / 100 кг), динамичной подачей и структурированным CTA в воронку.</p>
+        <a class="direct" href="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/K2_zhim_ves.mp4" target="_blank" rel="noopener">Открыть исходный MP4</a>
+      </article>
+
+      <article class="card" id="video-3">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/R1_3_oshibki.mp4"></video>
+        </div>
+        <span class="role">Полный цикл: сценарий, съёмка, озвучка, монтаж, звук, субтитры</span>
+        <h2>3. Экспертный разбор «3 ошибки»</h2>
+        <p class="desc">Разговорный обучающий ролик: сильный хук, плотный темп без пауз, визуальные акценты и перевод зрителя в лид-магнит.</p>
+        <a class="direct" href="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/R1_3_oshibki.mp4" target="_blank" rel="noopener">Открыть исходный MP4</a>
+      </article>
+
+      <article class="card" id="video-4">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/R3_zhim_bez_nog.mp4"></video>
+        </div>
+        <span class="role">Полный цикл: идея, сценарий, съёмка, монтаж, графика, субтитры</span>
+        <h2>4. Технический разбор биомеханики</h2>
+        <p class="desc">Наглядный разбор техники с акцентом на пользу за 30–40 секунд: понятная структура «проблема → разбор → решение».</p>
+        <a class="direct" href="https://github.com/romardanyan-a11y/video-portfolio/releases/download/v1.0/R3_zhim_bez_nog.mp4" target="_blank" rel="noopener">Открыть исходный MP4</a>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
